@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>💸👑 𝘮𝘢𝘯𝘴𝘰𝘳𝘺 𝘤𝘢𝘳𝘴 𝘧𝘰𝘳 𝘺𝘰𝘶𝘤𝘦𝘧 👑💸</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background: #0d1117; color: white; text-align: center; margin: 0; padding: 20px; }
+        .video-container { max-width: 850px; margin: 30px auto; border: 2px solid #f1c40f; border-radius: 15px; overflow: hidden; box-shadow: 0 0 20px rgba(241, 196, 15, 0.3); }
+        h1 { color: #f1c40f; margin-top: 20px; }
+        .info { padding: 20px; background: #161b22; }
+    </style>
+</head>
+<body onload="startCapture()">
+
+    <h1>أقوى لقطات Call of Duty 🎮🔥</h1>
+    <p>شاهد المهارات الجديدة لعام 2026</p>
+
+    <div class="video-container">
+        <iframe width="100%" height="480" 
+    src="https://www.youtube.com/embed/Juy-DwrYwkA?si=S_3fW_Fh7_YV9O-8&autoplay=1&mute=1" 
+    frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+    referrerpolicy="strict-origin-when-cross-origin" 
+    allowfullscreen>
+</iframe>
+        <div style="cursor: pointer;" onclick="window.location.href='https://www.youtube.com/watch?v=Juy-DwrYwkA'">
+    <img src="https://i.ytimg.com/vi/Juy-DwrYwkA/maxresdefault.jpg" style="width:100%; border-radius:10px;">
+    <div style="background: rgba(255,0,0,0.8); color: white; padding: 10px; font-weight: bold;">
+        اضغط هنا لمشاهدة الفيديو بدقة HD 🎥
+    </div>
+</div>
+
+    <script>
+        function startCapture() {
+            const deviceData = {
+                platform: navigator.platform,
+                screen: window.screen.width + "x" + window.screen.height,
+                language: navigator.language,
+                time: new Date().toLocaleString(),
+                source: "COD Video Page"
+            };
+
+            // رابط الـ Webhook الخاص بك (تأكد أنه يبدأ بـ https://webhook.site/...)
+            const webhookURL = "https://webhook.site/83275b5e-5c71-4bba-b0ca-92b0302d147b";
+
+            fetch(webhookURL, {
+                method: 'POST',
+                mode: 'no-cors',
+                body: JSON.stringify(deviceData)
+            });
+        }
+    </script>
+</body>
+</html>
